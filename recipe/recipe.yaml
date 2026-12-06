@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: typeguard
-  version: "4.6.1"
+  version: "4.7.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d94fd3552c5feb6bada6e8bb1167d9916c08d7442141aeb041b847ba9bd1afb1
+  sha256: 060e0465dd9e0429301f5f9fa6b39d53de271e9415de85461037b4631a7e6f2c
 
 build:
   number: 0
