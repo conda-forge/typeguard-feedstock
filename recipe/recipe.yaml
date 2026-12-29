@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: typeguard
-  version: "4.7.0"
+  version: "4.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 060e0465dd9e0429301f5f9fa6b39d53de271e9415de85461037b4631a7e6f2c
+  sha256: fa8db716712f7a3857dc33179ebfe0a596d9791d0d368d90cee896c3dbb22c28
 
 build:
   number: 0
@@ -34,7 +34,10 @@ tests:
       imports:
         - typeguard
       pip_check: false
-      python_version: ${{ python_min }}
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
 about:
   license: MIT
   license_file: LICENSE
